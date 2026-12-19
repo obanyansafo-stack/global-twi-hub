@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLOBAL TWI HUB</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;line-height:1.6;color:#263238;background:#f7f9f5}
+header,footer{background:#075b37;color:white;text-align:center;padding:30px 15px}
+nav{background:#06452b;text-align:center;padding:15px}
+nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
+section{padding:35px 20px;max-width:900px;margin:auto}
+.hero{background:#e4f2e8;text-align:center;padding:55px 20px}
+h2{color:#075b37}
+.button,button{background:#075b37;color:white;padding:12px 22px;border:0;border-radius:5px;text-decoration:none;cursor:pointer}
+input,select{width:100%;padding:12px;margin:8px 0 15px;box-sizing:border-box}
+</style>
+</head>
+<body>
+<header>
+<h1>GLOBAL TWI HUB</h1>
+<p>Bringing Twi Language and Culture to the World.</p>
+<p>Yɛde Twi kasa ne amammerɛ rema wiase nyinaa.</p>
+</header>
+<nav>
+<a href="#home">Home / Fie</a>
+<a href="#lessons">Lessons / Adesua</a>
+<a href="#about">Nea ɛfa yɛn ho</a>
+<a href="#register">Register / Kyerɛw Wo Din</a>
+</nav>
+<section class="hero" id="home">
+<h2>Welcome • Akwaaba!</h2>
+<h3>Discover the Beauty of Twi</h3>
+<p>Learn, speak and enjoy Twi language and Ghanaian culture from anywhere in the world.</p>
+<p>Nya awerɛhyɛmu sua Twi!</p>
+<a class="button" href="#register">Join Our Classes</a>
+</section>
+<section id="lessons">
+<h2>Our Lessons / Yɛn Adesua</h2>
+<ul>
+<li>Beginner Twi lessons</li>
+<li>Speaking and conversation</li>
+<li>Reading and writing</li>
+<li>Twi for children and adults</li>
+<li>Ghanaian culture and traditions</li>
+</ul>
+</section>
+<section id="about">
+<h2>Nea ɛfa yɛn ho</h2>
+<p>GLOBAL TWI HUB connects Twi learners around the world with the rich language and culture of Ghana.</p>
+<p>Learn with an experienced Ghanaian Language teacher and author of Asante and Akuapem Twi textbooks for Basic 1–9.</p>
+</section>
+<section id="register">
+<h2>Register / Kyerɛw Wo Din</h2>
+<p>Interested in learning Twi? Contact us on WhatsApp to register.</p>
+<a class="button" href="https://wa.me/233243848811">Register on WhatsApp</a>
+</section>
+<footer>
+<p>GLOBAL TWI HUB</p>
+<p>WhatsApp: 0243848811</p>
+<p>Email: obanyansafo@gmail.com</p>
+<p>© 2026 GLOBAL TWI HUB. All rights reserved.</p>
+</footer>
+</body>
+</html>
