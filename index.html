@@ -1,67 +1,126 @@
-
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GLOBAL TWI HUB</title>
-<style>
-body{margin:0;font-family:Arial,sans-serif;line-height:1.6;color:#263238;background:#f7f9f5}
-header,footer{background:#075b37;color:white;text-align:center;padding:30px 15px}
-nav{background:#06452b;text-align:center;padding:15px}
-nav a{color:white;text-decoration:none;margin:8px;font-weight:bold}
-section{padding:35px 20px;max-width:900px;margin:auto}
-.hero{background:#e4f2e8;text-align:center;padding:55px 20px}
-h2{color:#075b37}
-.button,button{background:#075b37;color:white;padding:12px 22px;border:0;border-radius:5px;text-decoration:none;cursor:pointer}
-input,select{width:100%;padding:12px;margin:8px 0 15px;box-sizing:border-box}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Asante and Akuapem Twi online with GLOBAL TWI HUB. Twi language and Ghanaian culture for learners around the world.">
+  <title>GLOBAL TWI HUB | Learn Twi Online</title>
+  <style>
+    :root { --green:#075b3b; --gold:#f2bd38; --cream:#fffaf0; --ink:#203128; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,sans-serif; line-height:1.6; color:var(--ink); background:var(--cream); }
+    .topbar { background:var(--green); color:white; text-align:center; padding:13px 16px; font-size:15px; }
+    .topbar strong { display:block; color:var(--gold); font-size:22px; letter-spacing:1.2px; }
+    .topbar a { color:white; font-weight:bold; overflow-wrap:anywhere; }
+    header { background:white; padding:15px 5%; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; box-shadow:0 2px 8px #00000010; }
+    .brand { color:var(--green); font-weight:800; font-size:20px; }
+    nav { display:flex; gap:18px; flex-wrap:wrap; }
+    nav a { color:var(--green); text-decoration:none; font-weight:bold; }
+    .hero { text-align:center; padding:76px 20px; background:linear-gradient(135deg,#075b3b,#0c7950); color:white; }
+    .hero .welcome { color:var(--gold); font-weight:bold; }
+    h1 { font-size:clamp(36px,6vw,60px); margin:8px 0; letter-spacing:1px; }
+    .tagline { font-size:22px; font-weight:bold; }
+    .twitag { font-style:italic; color:#ffe5a1; }
+    .buttons { margin-top:26px; display:flex; justify-content:center; gap:12px; flex-wrap:wrap; }
+    .button { display:inline-block; background:var(--gold); color:#183426; padding:12px 20px; border-radius:7px; text-decoration:none; font-weight:bold; }
+    .button.secondary { background:white; }
+    section { max-width:1050px; margin:auto; padding:55px 20px; }
+    h2 { color:var(--green); font-size:30px; text-align:center; margin-top:0; }
+    .intro { text-align:center; max-width:780px; margin:0 auto; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:28px; }
+    .card { background:white; border-radius:12px; padding:22px; box-shadow:0 3px 14px #0000000d; border-top:4px solid var(--gold); }
+    .card h3 { color:var(--green); margin-top:0; }
+    .about { background:#f2f5ef; max-width:none; }
+    .about-inner { max-width:900px; margin:auto; }
+    .founder { background:white; border-left:5px solid var(--gold); padding:20px; border-radius:8px; margin-top:24px; }
+    .register { text-align:center; }
+    .contact-box { background:white; border-radius:12px; padding:25px; max-width:700px; margin:25px auto 0; box-shadow:0 3px 14px #0000000d; }
+    .contact-box a { color:var(--green); font-weight:bold; overflow-wrap:anywhere; }
+    footer { background:#073d2a; color:white; text-align:center; padding:25px 15px; }
+    footer a { color:#ffe5a1; }
+    @media(max-width:600px) { header { justify-content:center; } nav { justify-content:center; } }
+  </style>
 </head>
 <body>
-<header>
-<h1>GLOBAL TWI HUB</h1>
-<p>Bringing Twi Language and Culture to the World.</p>
-<p>Yɛde Twi kasa ne amammerɛ rema wiase nyinaa.</p>
-</header>
-<nav>
-<a href="#home">Home / Fie</a>
-<a href="#lessons">Lessons / Adesua</a>
-<a href="#about">Nea ɛfa yɛn ho</a>
-<a href="#register">Register / Kyerɛw Wo Din</a>
-</nav>
-<section class="hero" id="home">
-<h2>Welcome • Akwaaba!</h2>
-<h3>Discover the Beauty of Twi</h3>
-<p>Learn, speak and enjoy Twi language and Ghanaian culture from anywhere in the world.</p>
-<p>Nya awerɛhyɛmu sua Twi!</p>
-<a class="button" href="#register">Join Our Classes</a>
-</section>
-<section id="lessons">
-<h2>Our Lessons / Yɛn Adesua</h2>
-<ul>
-<li>Beginner Twi lessons</li>
-<li>Speaking and conversation</li>
-<li>Reading and writing</li>
-<li>Twi for children and adults</li>
-<li>Ghanaian culture and traditions</li>
-</ul>
-</section>
-<section id="about">
-<h2>Nea ɛfa yɛn ho</h2>
-<p>GLOBAL TWI HUB connects Twi learners around the world with the rich language and culture of Ghana.</p>
-<p>Learn with an experienced Ghanaian Language teacher and author of Asante and Akuapem Twi textbooks for Basic 1–9.</p>
-</section>
-<section id="register">
-<h2>Register / Kyerɛw Wo Din</h2>
-<p>Interested in learning Twi? Contact us on WhatsApp to register.</p>
-<a class="button" href="https://wa.me/233243848811">Register on WhatsApp</a>
-</section>
-<footer>
-<p>GLOBAL TWI HUB</p>
-<p>WhatsApp: 0243848811</p>
-<p>Email: obanyansafo@gmail.com</p>
-<p>© 2026 GLOBAL TWI HUB. All rights reserved.</p>
-</footer>
+  <div class="topbar">
+    <strong>GLOBAL TWI HUB</strong>
+    Online Twi learning from Ghana to the world<br>
+    WhatsApp: <a href="https://wa.me/233243848811">+233 24 384 8811</a><br>
+    Visit our website: <a href="https://obanyansafo-stack.github.io/global-twi-hub/">https://obanyansafo-stack.github.io/global-twi-hub/</a>
+  </div>
+
+  <header>
+    <div class="brand">GLOBAL TWI HUB</div>
+    <nav>
+      <a href="#home">Home / Fie</a>
+      <a href="#lessons">Lessons / Adesua</a>
+      <a href="#about">Nea ɛfa yɛn ho</a>
+      <a href="#register">Register / Kyerɛw Wo Din</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="welcome">Welcome • Akwaaba</div>
+      <h1>GLOBAL TWI HUB</h1>
+      <div class="tagline">Bringing Twi Language and Culture to the World.</div>
+      <p class="twitag">Yɛde Twi kasa ne amammerɛ rema wiase nyinaa.</p>
+      <p>Learn, speak and enjoy Twi language and Ghanaian culture from anywhere in the world.</p>
+      <p><strong>Nya awerɛhyɛmu sua Twi!</strong></p>
+      <div class="buttons">
+        <a class="button" href="https://wa.me/233243848811?text=Hello%20GLOBAL%20TWI%20HUB.%20I%20would%20like%20to%20register%20for%20Twi%20lessons.">Register / Kyerɛw Wo Din</a>
+        <a class="button secondary" href="#lessons">Explore Lessons / Hwɛ Adesua</a>
+      </div>
+    </section>
+
+    <section id="lessons">
+      <h2>Discover the Beauty of Twi</h2>
+      <p class="intro">Learn Asante and Akuapem Twi online. Lessons are designed for children and adults, from beginners to more confident speakers.</p>
+      <div class="cards">
+        <article class="card"><h3>Beginner Twi</h3><p>Start with useful words, greetings and everyday expressions.</p></article>
+        <article class="card"><h3>Speaking & Conversation</h3><p>Build confidence through practical speaking and conversations.</p></article>
+        <article class="card"><h3>Reading & Writing</h3><p>Develop your Twi reading, spelling and writing skills.</p></article>
+        <article class="card"><h3>Children & Adults</h3><p>Learning opportunities for young learners and adult students.</p></article>
+        <article class="card"><h3>Asante & Akuapem Twi</h3><p>Explore both varieties of Twi with guided lessons.</p></article>
+        <article class="card"><h3>Ghanaian Culture</h3><p>Discover expressions, customs and cultural knowledge.</p></article>
+      </div>
+    </section>
+
+    <div class="about" id="about">
+      <div class="about-inner">
+        <section>
+          <h2>Nea ɛfa yɛn ho</h2>
+          <p class="intro">GLOBAL TWI HUB connects learners around the world with the Twi language and Ghanaian culture. Our aim is to make learning accessible, engaging and confidence-building wherever you live.</p>
+          <div class="founder">
+            <h3>Meet the Founder & Lead Twi Educator</h3>
+            <p>An experienced Ghanaian Language teacher and author of Asante and Akuapem Twi textbooks for Basic 1–9, committed to sharing Twi language and culture with learners around the world.</p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <section class="register" id="register">
+      <h2>Register for Twi Lessons</h2>
+      <p>Ready to begin? Contact GLOBAL TWI HUB on WhatsApp to ask about class options, fees and timetable.</p>
+      <div class="contact-box">
+        <p><strong>How to join:</strong></p>
+        <p>1. Send us a WhatsApp message.<br>
+        2. Tell us whether the learner is a child or an adult and their current Twi level.<br>
+        3. We will share available class options and registration details.<br>
+        4. After your class is confirmed, you will receive the Zoom meeting details.</p>
+        <p><strong>WhatsApp:</strong> <a href="https://wa.me/233243848811">+233 24 384 8811</a></p>
+        <p><strong>Email:</strong> <a href="mailto:obanyansafo@gmail.com">obanyansafo@gmail.com</a></p>
+        <p><strong>Website:</strong> <a href="https://obanyansafo-stack.github.io/global-twi-hub/">https://obanyansafo-stack.github.io/global-twi-hub/</a></p>
+        <a class="button" href="https://wa.me/233243848811?text=Hello%20GLOBAL%20TWI%20HUB.%20I%20would%20like%20to%20register%20for%20Twi%20lessons.">Message Us on WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>GLOBAL TWI HUB</strong><br>
+    Bringing Twi Language and Culture to the World.<br>
+    Website: <a href="https://obanyansafo-stack.github.io/global-twi-hub/">obanyansafo-stack.github.io/global-twi-hub/</a><br>
+    WhatsApp: +233 24 384 8811 · Email: obanyansafo@gmail.com
+  </footer>
 </body>
 </html>
